@@ -18,6 +18,6 @@ Python · SQL · R · Pandas · scikit-learn · TensorFlow/Keras · Power BI · 
 
 ## Connect
 
-[LinkedIn — Mohamed Dewair](https://www.linkedin.com/in/mohamed-dewair-2b4509456/)
+[LinkedIn — Mohamed Dewair](https://www.linkedin.com/in/mohamed-dewair-2b4509456/) · [Personal Portfolio — All 15 projects](https://mohamed-dewair-portfolio.workspace-549549.chatgpt.site)
 
 Based in Alexandria, Egypt. Interested in data engineering, data science and analytics internships.
